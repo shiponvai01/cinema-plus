@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <title>Cinema+</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2>CINEMA+</h2>
+    <div id="hello">Welcome</div>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="notice">
+        <b>📢 Notice</b>
+        <p id="notice">Welcome to Cinema+</p>
+      </div>
+
+      <input id="search" type="search" placeholder="Search videos...">
+
+      <h3>Popular Videos</h3>
+      <div id="popular" class="grid"></div>
+
+      <h3>Latest Release</h3>
+      <div id="latest" class="grid"></div>
+    </section>
+
+    <section id="category" hidden>
+      <h3>Categories</h3>
+      <div id="categories"></div>
+    </section>
+
+    <section id="saved" hidden>
+      <h3>Saved Videos</h3>
+      <div id="savedResults" class="grid"></div>
+    </section>
+
+    <section id="profile" hidden>
+      <h3>My Profile</h3>
+      <img id="avatar" width="70" alt="Profile">
+      <p id="profileName">Loading...</p>
+      <p id="profileUsername"></p>
+      <p id="profileId"></p>
+    </section>
+  </main>
+
+  <nav>
+    <button data-page="home">Home</button>
+    <button data-page="category">Category</button>
+    <button data-page="saved">Saved</button>
+    <button data-page="profile">Profile</button>
+  </nav>
+
+  <div id="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
